@@ -26,4 +26,6 @@ Route::get('hero/update/{category_id}', [HeroBannerController::class, 'HeroBanne
 // FrontendController routes 
 Route::get('about', [FrontendController::class, 'about']);
 Route::get('members', [FrontendController::class, 'members']);
+Route::get('events', [FrontendController::class, 'events']);
+Route::get('contact', [FrontendController::class, 'contact']);
 

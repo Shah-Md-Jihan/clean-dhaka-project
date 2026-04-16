@@ -13,4 +13,12 @@ class FrontendController extends Controller
     function members(){
         return view('members');
     }
+
+    function events(){
+        return view('events');
+    }
+
+    function contact(){
+        return view('contact');
+    }
 }

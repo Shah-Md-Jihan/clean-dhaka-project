@@ -28,9 +28,8 @@
                         <li><a href="{{ url('/') }}">হোম</a></li>
                         <li><a href="{{ url('about') }}">আমাদের সম্পর্কে</a></li>
                         <li><a href="{{ url('members') }}">সদস্যরা</a></li>
-                        <li><a>ইভেন্ট</a></li>
-                        <li><a>মিডিয়া</a></li>
-                        <li><a>যোগাযোগ</a></li>
+                        <li><a href="{{ url('events') }}">ইভেন্ট</a></li>
+                        <li><a href="{{ url('contact') }}">যোগাযোগ</a></li>
                     </ul>
                 </div>
                 <img width="80px" src="{{ asset('frontend_assets/custom/logo.png') }}" alt="">
@@ -40,9 +39,8 @@
                     <li><a href="{{ url('/') }}">হোম</a></li>
                     <li><a href="{{ url('about') }}">আমাদের সম্পর্কে</a></li>
                     <li><a href="{{ url('members') }}">সদস্যরা</a></li>
-                    <li><a>ইভেন্ট</a></li>
-                    <li><a>মিডিয়া</a></li>
-                    <li><a>যোগাযোগ</a></li>
+                    <li><a href="{{ url('events') }}">ইভেন্ট</a></li>
+                    <li><a href="{{ url('contact') }}">যোগাযোগ</a></li>
                 </ul>
             </div>
             <div class="navbar-end">
@@ -66,9 +64,8 @@
             <a href="{{ url('/') }}">হোম</a>
             <a href="{{ url('about') }}">আমাদের সম্পর্কে</a>
             <a href="{{ url('members') }}">সদস্যরা</a>
-            <a>ইভেন্ট</a>
-            <a>মিডিয়া</a>
-            <a>যোগাযোগ</a>
+            <a href="{{ url('events') }}">ইভেন্ট</a>
+            <a href="{{ url('contact') }}">যোগাযোগ</a>
         </nav>
         <nav>
             <div class="grid grid-flow-col gap-4">
