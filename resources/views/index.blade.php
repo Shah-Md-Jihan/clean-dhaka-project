@@ -27,9 +27,9 @@
                     চলুন আমরা সবাই মিলে আমাদের শহর পরিষ্কার করি এবং সচেতনতা তৈরি করি।
                 </p>
 
-                <button class="bg-[#10662c] hover:bg-green-600 px-6 py-3 rounded-sm font-semibold">
+                <a href="{{ url('volunteer/add') }}" class="bg-[#10662c] hover:bg-green-600 px-6 py-3 rounded-sm font-semibold">
                     স্বেচ্ছাসেবক হিসেবে যোগ দিন
-                </button>
+                </a>
 
             </div>
 

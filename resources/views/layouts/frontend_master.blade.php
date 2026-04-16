@@ -32,7 +32,7 @@
                         <li><a href="{{ url('contact') }}">যোগাযোগ</a></li>
                     </ul>
                 </div>
-                <img width="80px" src="{{ asset('frontend_assets/custom/logo.png') }}" alt="">
+                <a href="{{ url('/') }}"><img width="80px" src="{{ asset('frontend_assets/custom/logo.png') }}" alt=""></a>
             </div>
             <div class="navbar-center hidden lg:flex">
                 <ul class="menu menu-horizontal px-1">
@@ -44,7 +44,7 @@
                 </ul>
             </div>
             <div class="navbar-end">
-                <a class="btn bg-[#10662c] text-white font-semibold">এখনই যোগ দিন</a>
+                <a href="{{ url('volunteer/add') }}" class="btn bg-[#10662c] text-white font-semibold">এখনই যোগ দিন</a>
             </div>
         </div>
     </header>

@@ -3,6 +3,7 @@
 use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\FrontendController;
 use App\Http\Controllers\HeroBannerController;
+use App\Http\Controllers\VolunteerController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -29,3 +30,8 @@ Route::get('members', [FrontendController::class, 'members']);
 Route::get('events', [FrontendController::class, 'events']);
 Route::get('contact', [FrontendController::class, 'contact']);
 
+
+// VolunteerController route 
+Route::get('volunteer', [VolunteerController::class, 'index']);
+Route::get('volunteer/add', [VolunteerController::class, 'volunteerAdd']);
+Route::post('volunteer/post', [VolunteerController::class, 'volunteerPost']);
