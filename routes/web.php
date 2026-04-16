@@ -1,0 +1,23 @@
+<?php
+
+use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\HeroBannerController;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', function () {
+    return view('index');
+});
+
+Auth::routes();
+
+Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+
+
+// category controller routes
+Route::get('add/category', [CategoryController::class, 'addCategory']);
+Route::post('add/category/post', [CategoryController::class, 'addCategoryPost'])->name('addCategory');
+
+
+// hero controller routes
+Route::get('hero', [HeroBannerController::class, 'HeroBanner']);
+Route::get('hero/update/{category_id}', [HeroBannerController::class, 'HeroBannerUpdate']);
