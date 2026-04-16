@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\FrontendController;
 use App\Http\Controllers\HeroBannerController;
 use Illuminate\Support\Facades\Route;
 
@@ -21,3 +22,8 @@ Route::post('add/category/post', [CategoryController::class, 'addCategoryPost'])
 // hero controller routes
 Route::get('hero', [HeroBannerController::class, 'HeroBanner']);
 Route::get('hero/update/{category_id}', [HeroBannerController::class, 'HeroBannerUpdate']);
+
+// FrontendController routes 
+Route::get('about', [FrontendController::class, 'about']);
+Route::get('members', [FrontendController::class, 'members']);
+
