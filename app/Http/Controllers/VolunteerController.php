@@ -24,7 +24,7 @@ class VolunteerController extends Controller
         'email' => 'required|email|unique:volunteers,email',
         'phone' => 'required',
         'address' => 'required',
-        'image' => 'nullable|image',
+        'image' => 'required|image',
     ]);
 
     $imagePath = null;
@@ -41,7 +41,7 @@ class VolunteerController extends Controller
         'image' => $imagePath,
     ]);
 
-    echo "done";
+    return back()->with('success', 'স্বাগতম! আপনি সফলভাবে স্বেচ্ছাসেবক হিসেবে যুক্ত হয়েছেন।');
 }
 
 }
