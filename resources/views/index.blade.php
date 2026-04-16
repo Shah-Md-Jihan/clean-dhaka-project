@@ -102,7 +102,7 @@
 
                         আমাদের লক্ষ্য শুধু পরিষ্কার শহর নয়, বরং একটি সচেতন ও দায়িত্বশীল সমাজ গড়ে তোলা।
                     </p>
-                    <button class="btn btn-primary">আরও জানুন</button>
+                    <a href="{{ url('about') }}" class="btn btn-primary">আরও জানুন</a>
                 </div>
             </div>
         </div>
@@ -187,7 +187,7 @@
             </div>
         </div>
         <div class='flex justify-center'>
-            <button class="btn btn-success text-white">🤝 স্বেচ্ছাসেবক হিসেবে যোগ দিন</button>
+            <a href="{{ url('volunteer/add') }}" class="btn btn-success text-white">🤝 স্বেচ্ছাসেবক হিসেবে যোগ দিন</a>
         </div>
     </section>
 
