@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Volunteer;
 
 class FrontendController extends Controller
 {
@@ -11,7 +12,8 @@ class FrontendController extends Controller
     }
 
     function members(){
-        return view('members');
+        $volunteers = Volunteer:: all();
+        return view('members', compact('volunteers'));
     }
 
     function events(){
