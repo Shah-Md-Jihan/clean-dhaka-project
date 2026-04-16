@@ -47,6 +47,10 @@
                         <li class="nav-item">
                             <a class="nav-link" href="{{ url('volunteer') }}">Volunteers</a>
                         </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url('polution/report/list') }}">Report</a>
+                        </li>
                     </ul>
 
                     <!-- Right Side Of Navbar -->

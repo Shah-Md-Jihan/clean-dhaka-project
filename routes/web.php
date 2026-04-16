@@ -4,6 +4,7 @@ use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\FrontendController;
 use App\Http\Controllers\HeroBannerController;
 use App\Http\Controllers\VolunteerController;
+use App\Http\Controllers\PollutionController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -35,3 +36,8 @@ Route::get('contact', [FrontendController::class, 'contact']);
 Route::get('volunteer', [VolunteerController::class, 'index']);
 Route::get('volunteer/add', [VolunteerController::class, 'volunteerAdd']);
 Route::post('volunteer/post', [VolunteerController::class, 'volunteerPost']);
+
+
+// PollutionController route 
+Route::post('polution/report/post', [PollutionController::class, 'pollutionReportPost']);
+Route::get('polution/report/list', [PollutionController::class, 'pollutionReportList']);
